@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Gestão diária de atendimentos para a Kings Barbearia.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+  <title>Kings | Gestão da barbearia</title>
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <a class="brand" href="#inicio"><span class="brand-mark">K</span><span>KINGS</span></a>
+      <p id="today-label">CARREGANDO DATA</p>
+    </header>
+
+    <section id="inicio" class="intro">
+      <div><p class="eyebrow">PAINEL DA BARBEARIA</p><h1>Dia de deixar<br>boa impressão.</h1><p>Registre cada atendimento, acompanhe seus clientes e veja o faturamento do dia em tempo real.</p></div>
+      <div class="scissors" aria-hidden="true">✂</div>
+    </section>
+
+    <section class="dashboard" aria-label="Resumo financeiro do dia">
+      <article class="stat-card featured"><span>Faturamento hoje</span><strong id="revenue">R$ 0,00</strong><small id="revenue-note">0 atendimentos concluídos</small></article>
+      <article class="stat-card"><span>Clientes atendidos</span><strong id="clients-count">0</strong><small>no dia de hoje</small></article>
+      <article class="stat-card"><span>Ticket médio</span><strong id="average-ticket">R$ 0,00</strong><small>por atendimento</small></article>
+    </section>
+
+    <section class="workspace">
+      <form id="client-form" class="panel register-panel">
+        <div class="panel-title"><div><p class="eyebrow">NOVO ATENDIMENTO</p><h2>Registrar cliente</h2></div><span class="step">01</span></div>
+        <label for="client-name">Nome do cliente</label>
+        <input id="client-name" name="client-name" type="text" placeholder="Ex.: João da Silva" maxlength="70" autocomplete="name" required>
+        <fieldset><legend>Serviço realizado</legend><div id="service-options" class="service-options"></div></fieldset>
+        <div class="service-preview"><span>Valor do serviço</span><strong id="selected-price">R$ 35,00</strong></div>
+        <p id="form-message" class="form-message" role="status" aria-live="polite"></p>
+        <button class="primary-button" type="submit">Salvar atendimento <span>→</span></button>
+      </form>
+
+      <section class="panel records-panel" aria-labelledby="records-title">
+        <div class="panel-title"><div><p class="eyebrow">ATENDIMENTOS DO DIA</p><h2 id="records-title">Agenda concluída</h2></div><button id="clear-day" class="clear-button" type="button">Limpar dia</button></div>
+        <div class="table-wrap"><table><thead><tr><th>Cliente</th><th>Serviço</th><th>Valor</th><th></th></tr></thead><tbody id="records-list"></tbody></table></div>
+        <p id="empty-state" class="empty-state">Nenhum atendimento registrado hoje.</p>
+      </section>
+    </section>
+    <p class="storage-note">Seus registros ficam salvos neste navegador. Você pode fechar e voltar quando quiser.</p>
+  </main>
+</body>
+</html>

@@ -1,0 +1,16 @@
+{
+  "services": [
+    { "id": "corte", "name": "Somente corte", "description": "Corte completo", "price": 35 },
+    { "id": "barba", "name": "Somente barba", "description": "Barba alinhada", "price": 20 },
+    { "id": "hidratacao", "name": "Somente hidratação", "description": "Hidratação completa", "price": 25 },
+    { "id": "corte-barba", "name": "Corte + barba", "description": "Corte completo e barba alinhada", "price": 50 },
+    { "id": "corte-hidratacao", "name": "Corte + hidratação", "description": "Corte completo e hidratação", "price": 60 },
+    { "id": "barba-hidratacao", "name": "Barba + hidratação", "description": "Barba alinhada e hidratação", "price": 40 },
+    { "id": "completo", "name": "Corte + barba + hidratação", "description": "Experiência Kings completa", "price": 80 }
+  ],
+  "initialClients": [
+    { "name": "Lucas Ferreira", "service": "corte-barba", "time": "09:15" },
+    { "name": "Matheus Rocha", "service": "corte", "time": "10:00" },
+    { "name": "André Nascimento", "service": "barba", "time": "11:30" }
+  ]
+}
